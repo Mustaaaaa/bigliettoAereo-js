@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Biglietto Aereo</title>
+
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+
+<body>
+
+    <!-- Sezione banner conferma acquisto biglietti -->
+    <section id="banner_conferma_acquisto_biglietti"
+        class="hidden h-full w-full bg-black/50 absolute z-50 flex justify-center items-center ">
+
+        <div class="h-[calc(50%)] w-[calc(40%)] bg-white rounded-lg flex justify-center items-center">
+
+            <div class="relative border-2 w-[calc(90%)] h-[calc(90%)] rounded-lg flex justify-center items-center">
+
+                <button onclick="chiusuraConfermaAcquistoBiglietti()"
+                    class="absolute top-4 right-4 text-white text-2xl cursor-pointer border-2 rounded-lg bg-gray-700 hover:bg-gray-900 active:bg-gray-700 w-10 aspect-square">
+
+                    X
+
+                </button>
+
+                <p class="text-3xl font-bold">Acquisto biglietti confermato </p>
+
+                <div class="flex justify-center items-center ml-2 bg-green-600 rounded-full w-11 aspect-square">
+
+                    <i class="fa-solid fa-check text-3xl text-white"></i>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Sezione ticket -->
+    <section class="h-auto w-screen flex justify-center items-center">
+
+        <div class="h-[90%] w-[90%] gap-5 bg-white rounded-xl flex justify-start items-center flex-col pt-10">
+
+            <div class="flex justify-between items-center w-40">
+
+                <button onclick="diminuisci()"
+                    class="text-white text-2xl cursor-pointer border-2 rounded-lg bg-gray-700 hover:bg-gray-900 active:bg-gray-700 w-10 aspect-square">
+
+                    -
+
+                </button>
+
+                <div>
+
+                    <p id="totale_numero_biglietti"></p>
+
+                </div>
+
+                <button onclick="aumenta()"
+                    class="text-white text-2xl cursor-pointer border-2 rounded-lg bg-gray-700 hover:bg-gray-900 active:bg-gray-700 w-10 aspect-square">
+
+                    +
+
+                </button>
+
+            </div>
+
+            <div class="border-2 rounded-lg h-full w-full p-15">
+
+                <div id="biglietto" class=" flex flex-col gap-3"></div>
+
+                <div class="flex justify-center items-center mt-5 gap-5">
+
+                    <button onclick="aperturaConfermaAcquistoBiglietti()"
+                        class="text-white text-2xl cursor-pointer border-2 rounded-lg bg-gray-700 hover:bg-gray-900 active:bg-gray-700 w-20">
+
+                        Invia
+
+                    </button>
+
+                    <p>Prezzo totale: <span id="prezzo_totale"></span></p>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+
+
+
+
+    <script src="./script.js"></script>
+</body>
+
+</html>

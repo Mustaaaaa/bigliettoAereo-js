@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biglietto aereo</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+
+<body>
+
+    <main class="min-h-screen flex justify-center items-start bg-back pt-10">
+
+        <section id="contatore_biglietti"
+            class="flex flex-col justify-center w-[90%] border-2 border-black rounded-lg p-10">
+            <div class="flex justify-center items-center gap-5">
+
+                <button id="btn_diminuisci"
+                    class="text-white text-2xl border-2 rounded-lg cursor-pointer bg-gray-700 hover:bg-gray-900 active:bg-gray-700 w-10 aspect-square flex justify-center"
+                    onclick="diminuisci()">
+                    -
+                </button>
+
+                <p id="totale_numero_biglietti" class=""></p>
+
+                <button id="btn_aumenta"
+                    class="text-white text-2xl border-2 rounded-lg cursor-pointer bg-gray-700 hover:bg-gray-900 active:bg-gray-700 w-10 aspect-square flex justify-center"
+                    onclick="aumenta()">
+                    +
+                </button>
+            </div>
+
+            <div class="border- rounded-lg p-10 flex flex-col gap-5">
+
+                <div id="biglietto" class="flex flex-col gap-5">
+
+                </div>
+
+                <div class="flex justify-center items-center gap-5 pt-5">
+                    <button id="btn-invia"
+                        class="text-white text-xl border-2 rounded-lg cursor-pointer bg-gray-700 hover:bg-gray-900 active:bg-gray-700 w-24 py-1">
+                        Invia
+                    </button>
+                    <p class="text-xl"> Prezzo totale: <span id="prezzo_totale" class="font-bold"></span> </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+
+    <script src="./script2.js"></script>
+</body>
+
+</html>
