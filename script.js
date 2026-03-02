@@ -1,10 +1,5 @@
 const totaleNumeroBiglietti = document.getElementById("totale_numero_biglietti");
 const biglietto = document.getElementById("biglietto");
-
-
-
-
-
 let n = 1;
 
 totaleNumeroBiglietti.innerHTML = n;
@@ -307,3 +302,5 @@ function resetErrore(input) {
 
     };
 };
+
+
